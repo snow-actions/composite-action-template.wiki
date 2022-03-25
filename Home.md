@@ -26,7 +26,7 @@ Update the action.yml with your steps for your action.
 
 ## Test
 
-Test is written in [test.yml](.github/workflows/test.yml).
+Test is written in [test.yml](https://github.com/snow-actions/composite-action-template/blob/main/.github/workflows/test.yml).
 
 You can use `test`, `[`, `[[` and `((` commands for asserting on bash.
 
@@ -49,7 +49,7 @@ You can now validate the action by referencing `./` in a workflow in your repo (
     who-to-greet: World
 ```
 
-See the [actions tab](https://github.com/actions/composite-action-template/actions) for runs of this action! :rocket:
+See the [actions tab](https://github.com/snow-actions/composite-action-template/actions) for runs of this action! :rocket:
 
 ## Usage
 
