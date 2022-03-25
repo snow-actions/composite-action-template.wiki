@@ -2,7 +2,11 @@
 
 Use this template to bootstrap the creation of a [composite action](https://docs.github.com/en/actions/creating-actions/creating-a-composite-action).:rocket:
 
-This template includes tests, a validation workflow and versioning guidance.  
+This template includes tests, a validation workflow and versioning guidance.
+
+### Other languages
+
+- [日本語](https://zenn.dev/snowcait/articles/787e83640746e1)
 
 ## Create an action from this template
 
